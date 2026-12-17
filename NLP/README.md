@@ -1,4 +1,4 @@
-# 📚 Natural Language Processing (NLP)
+# 📚 Natural Language Processing (NLP) Notes
 
 ## 📌 About This Repository
 
@@ -20,3 +20,41 @@ These notes are prepared as part of my continuous learning journey in **Data Sci
 - Learn sentiment analysis and text classification.
 - Explore Deep Learning and Transformer-based NLP.
 - Develop practical NLP applications.
+
+## 📖 Topics Covered
+
+| S.No | Topic | Description |
+|---|---|---|
+| 01 | Introduction to NLP | Fundamentals and applications |
+| 02 | Text Preprocessing | Cleaning and preparing text |
+| 03 | Tokenization | Word and sentence tokenization |
+| 04 | Stopwords Removal | Removing commonly used words |
+| 05 | Stemming | Reducing words to their root form |
+| 06 | Lemmatization | Converting words into meaningful base forms |
+| 07 | POS Tagging | Parts of Speech identification |
+| 08 | Named Entity Recognition | Identifying names, places, organizations |
+| 09 | Bag of Words | Text representation |
+| 10 | TF-IDF | Term Frequency-Inverse Document Frequency |
+| 11 | N-Grams | Understanding word sequences |
+| 12 | Word Embeddings | Word2Vec and GloVe |
+| 13 | Sentiment Analysis | Identifying opinions and emotions |
+| 14 | Text Classification | Categorizing text data |
+| 15 | Transformers | Modern NLP architectures |
+| 16 | BERT | Bidirectional language representation |
+| 17 | Large Language Models | Understanding LLM fundamentals |
+
+## 🛠️ Technologies & Tools
+
+- Python
+- NLTK
+- spaCy
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- TensorFlow
+- PyTorch
+- Hugging Face Transformers
+- Jupyter Notebook
+
