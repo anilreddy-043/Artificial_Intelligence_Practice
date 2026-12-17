@@ -58,3 +58,39 @@ These notes are prepared as part of my continuous learning journey in **Data Sci
 - Hugging Face Transformers
 - Jupyter Notebook
 
+## 📂 Repository Structure
+
+```text
+Natural-Language-Processing-Notes/
+│
+├── 01_Introduction_to_NLP/
+├── 02_Text_Preprocessing/
+├── 03_Tokenization/
+├── 04_Stopwords_Removal/
+├── 05_Stemming/
+├── 06_Lemmatization/
+├── 07_POS_Tagging/
+├── 08_Named_Entity_Recognition/
+├── 09_Bag_of_Words/
+├── 10_TF_IDF/
+├── 11_N_Grams/
+├── 12_Word_Embeddings/
+├── 13_Sentiment_Analysis/
+├── 14_Text_Classification/
+├── 15_Transformers/
+├── 16_BERT/
+├── 17_Large_Language_Models/
+│
+├── Python_Examples/
+├── Datasets/
+├── Images/
+│
+└── README.md
+```
+
+## ⚙️ Installation
+
+
+⭐ If you find these notes helpful, consider giving this repository a star!
+
+**Keep Learning | Keep Practicing | Keep Building!**
