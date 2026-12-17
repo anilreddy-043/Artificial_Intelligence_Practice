@@ -10,6 +10,9 @@ The purpose of this repository is to build a strong foundation in NLP, understan
 
 These notes are prepared as part of my continuous learning journey in **Data Science, Machine Learning, Artificial Intelligence, and NLP**.
 
+<img width="1628" height="907" alt="image" src="https://github.com/user-attachments/assets/0f344ef0-96dc-4951-a9df-9a10c3d12259" />
+
+
 ## 🎯 Learning Objectives
 
 - Understand NLP fundamentals and terminology.
