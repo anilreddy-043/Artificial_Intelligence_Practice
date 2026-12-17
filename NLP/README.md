@@ -114,3 +114,14 @@ Install the required libraries:
 pip install numpy pandas matplotlib seaborn nltk spacy scikit-learn tensorflow torch transformers jupyter
 ```
 
+## 💡 Applications of NLP
+
+1. Chatbots and Virtual Assistants
+2. Sentiment Analysis
+3. Spam Email Detection
+4. Language Translation
+5. Text Summarization
+6. Speech Recognition
+7. Question Answering Systems
+8. Information Extraction
+9. Search Engines
