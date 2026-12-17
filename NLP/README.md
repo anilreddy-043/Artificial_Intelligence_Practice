@@ -90,7 +90,27 @@ Natural-Language-Processing-Notes/
 
 ## ⚙️ Installation
 
+Clone the repository:
 
-⭐ If you find these notes helpful, consider giving this repository a star!
+```bash
+git clone https://github.com/anilreddy-043/Natural-Language-Processing-Notes.git
+```
 
-**Keep Learning | Keep Practicing | Keep Building!**
+Navigate to the project:
+
+```bash
+cd Natural-Language-Processing-Notes
+```
+
+Activate the Conda environment:
+
+```bash
+conda activate DataScience
+```
+
+Install the required libraries:
+
+```bash
+pip install numpy pandas matplotlib seaborn nltk spacy scikit-learn tensorflow torch transformers jupyter
+```
+
