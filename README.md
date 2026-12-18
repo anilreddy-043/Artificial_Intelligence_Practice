@@ -4,6 +4,9 @@ Welcome to my **Artificial Intelligence Practice** repository! This repository c
 
 The main objective of this repository is to develop a strong foundation in Artificial Intelligence by understanding core concepts, implementing algorithms, exploring machine learning techniques, and building intelligent applications using Python.
 
+<img width="1618" height="922" alt="image" src="https://github.com/user-attachments/assets/5868e064-a326-4288-b7fd-648262f36bd7" />
+
+
 ## 🎯 Objectives
 
 - Understand Artificial Intelligence fundamentals.
